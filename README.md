@@ -390,3 +390,15 @@ Lyrics are copyright of their owners. Dualyrics only displays lyrics fetched fro
 [MIT](LICENSE). Copyright (c) 2026 [morpheusadam](https://github.com/morpheusadam) and Dualyrics contributors.
 
 Made by [morpheusadam](https://github.com/morpheusadam). If Dualyrics is useful to you, a [star](https://github.com/morpheusadam/Dualyrics/stargazers) is the best thanks.
+
+<!-- jala:footer:start -->
+---
+
+### Connect & support
+
+- Website: [bineret.com](https://bineret.com)
+- Telegram: [@Bineretweb](https://t.me/Bineretweb)
+- GitHub: [@morpheusadam](https://github.com/morpheusadam)
+
+If this project is useful to you, a star helps other people find it.
+<!-- jala:footer:end -->
