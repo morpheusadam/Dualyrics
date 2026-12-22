@@ -399,6 +399,7 @@ Made by [morpheusadam](https://github.com/morpheusadam). If Dualyrics is useful 
 - Website: [bineret.com](https://bineret.com)
 - Telegram: [@Bineretweb](https://t.me/Bineretweb)
 - GitHub: [@morpheusadam](https://github.com/morpheusadam)
+- Donate (crypto: USDT, BTC, ETH): https://github.com/morpheusadam/.github/blob/main/DONATE.md
 
 If this project is useful to you, a star helps other people find it.
 <!-- jala:footer:end -->
